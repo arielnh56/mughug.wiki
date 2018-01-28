@@ -2,8 +2,9 @@ First install Eagle etc - see the wiki page on that.
 
 The following few things will get you started:
 
-the board and schematic are linked. You switch between them with the SCH/BRD button on the toolbar
-the green links in the schematic view are called "Nets", you create them with the green L tool, and delete them with the trashcan tool.
+The board and schematic are linked. You switch between them with the SCH/BRD button on the toolbar
+
+The green links in the schematic view are called "Nets", you create them with the green L tool, and delete them with the trashcan tool.
 
 The board is in multiple layers. To select what layers you can see, use the Show/Hide/Edit Layers tools (blue/red/green button). You can "select none" then add the ones you want. The interesting ones for now are:
 
@@ -21,4 +22,5 @@ The board is in multiple layers. To select what layers you can see, use the Show
 * 28 bValues (bottom printing - part values)
 
 Converting unrouted nets to copper tracks is called "routing" and is the "blue lines connecting two green dots" button. Deleting the tracks is called "ripup" and is the button next to that. 
-As an assignment, type "RIPUP ;"  into the command line in Eagle (the typable space above the display in the board view). This will unroute everything so you can start from scratch, move components around etc.
+
+As an assignment, type "**RIPUP ;**"  into the command line in Eagle (the typable space above the display in the board view). This will unroute everything so you can start from scratch, move components around etc.
