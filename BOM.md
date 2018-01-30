@@ -1,7 +1,7 @@
 # Bill of Materials (BOM)
 
-| Item | ID      | Description              | Manufacturer     | Part #               | Vendor              | Quantity |
-| ---- | ---     |-----------               | ------------     | ------               | ------              | -------- |
+| Item | ID      | Description              | Manufacturer     | Part #               | Vendor              | Qty |
+| ---- | ---     |-----------               | ------------     | ------               | ------              | --- |
 | 1    |         | Proto board              | OSHPark.com      | TBD                  | OSHPark             | 1        |
 | 2    | Trinket | Trinket 5V               | Adafruit         | 1501                 | Adafruit            | 1        |
 | 3    | Lipo    | Protrinket lipo backpack | Adafruit         | 212                  | Adafruit            | 1        |
